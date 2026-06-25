@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "Pritech Task Manager",
+    "slug": "pritech-task-manager",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#F2F4F7"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#F2F4F7"
+      },
+      "package": "com.anonymous.pritechtaskmanager"
+    }
+  }
+}
